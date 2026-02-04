@@ -15,30 +15,30 @@ To work as a **Penetration Tester / Application Security Engineer**, leveraging 
 
 ### 🔴 Penetration Testing & Offensive Security
 
-| Skill | Associated Project |
-|------|-------------------|
-| Network & Service Enumeration | <a href="https://google.com">Nmap Enumeration Lab</a> |
-| Vulnerability Assessment & Analysis | Vulnerability Assessment Lab |
-| Remote Code Execution (RCE) Exploitation | DistCC RCE (CVE-2004-2687) |
-| Linux Privilege Escalation | PrivEsc Practice Labs |
-| Web Application Penetration Testing | OWASP Top 10 Labs |
-| Post-Exploitation & Lateral Movement | Internal Network Lab |
-| Payload Testing & Exploit Validation | Metasploit Labs |
-| Professional Pentest Reporting | Real-World Reports |
+| Skill |
+|------|
+| Network & Service Enumeration |
+| Vulnerability Assessment & Analysis | 
+| Remote Code Execution (RCE) Exploitation |
+| Linux Privilege Escalation | 
+| Web Application Penetration Testing |
+| Post-Exploitation & Lateral Movement |
+| Payload Testing & Exploit Validation |
+| Professional Pentest Reporting |
 
 ---
 
 ### 🧪 Software Quality Assurance (SQA)
 
-| Skill | Associated Project |
-|------|-------------------|
-| Manual Functional & Regression Testing | Production Web Apps |
-| Test Case Design & Test Planning | Agile QA Projects |
-| Automation Testing (UI & API) | Selenium & Postman Labs |
-| API Testing & Validation | REST API Test Suites |
-| Security Test Case Design | Secure SDLC Labs |
-| Defect Tracking & Root Cause Analysis | Jira-Based Workflows |
-| Agile / Scrum Collaboration | Cross-Functional Teams |
+| Skill |
+|------|
+| Manual Functional & Regression Testing |
+| Test Case Design & Test Planning |
+| Automation Testing (UI & API) |
+| API Testing & Validation | |
+| Security Test Case Design |
+| Defect Tracking & Root Cause Analysis | 
+| Agile / Scrum Collaboration | 
 
 ---
 
