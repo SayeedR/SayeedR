@@ -1,7 +1,7 @@
 # Hello, I'm Syeed Anwar 👋  
 <a href="https://linkedin.com/in/syeed-anwar"><img src="https://img.shields.io/badge/-LinkedIn-0072b1?&style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 
-I’m a **Penetration Tester & Software Quality Assurance (SQA) Engineer** with 3+ years of hands-on experience testing, breaking, and securing web and network-based systems. I combine **attacker mindset** with **quality-driven testing** to uncover security flaws early and help teams ship secure software.
+I’m a **Penetration Tester & Software Quality Assurance (SQA) Engineer** with 3.6+ years of hands-on experience testing, breaking, and securing web and network-based systems. I combine **attacker mindset** with **quality-driven testing** to uncover security flaws early and help teams ship secure software.
 
 ---
 
